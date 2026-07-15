@@ -1,0 +1,2 @@
+-- VIA PRIME CENTRAL v0.3.9
+-- Espelho do SQL principal. Aplicar a versão completa pelo repo ViaPrimeFlutter.
