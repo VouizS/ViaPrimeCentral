@@ -1,0 +1,54 @@
+name: Build Android Via Prime Central
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build-central:
+    name: Build Central
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar codigo
+        uses: actions/checkout@v4
+
+      - name: Preparar Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+
+      - name: Dependencias Central
+        run: |
+          flutter pub get
+          dart run flutter_launcher_icons || true
+
+      - name: Validar Central
+        run: |
+          dart format lib
+          flutter analyze lib --no-fatal-infos --no-fatal-warnings
+
+      - name: Compilar APK debug Central
+        run: |
+          flutter clean
+          flutter pub get
+          flutter build apk --debug \
+            --dart-define=VIAPRIME_SUPABASE_URL="${{ secrets.VIAPRIME_SUPABASE_URL }}" \
+            --dart-define=VIAPRIME_SUPABASE_PUBLISHABLE_KEY="${{ secrets.VIAPRIME_SUPABASE_PUBLISHABLE_KEY }}"
+
+      - name: Preparar artefato APK Central
+        run: |
+          set -e
+          VERSION_NAME="$(grep '^version:' pubspec.yaml | awk '{print $2}' | cut -d'+' -f1)"
+          mkdir -p artifacts
+          APK="build/app/outputs/flutter-apk/app-debug.apk"
+          test -f "$APK"
+          cp "$APK" "artifacts/ViaPrime-Central-v${VERSION_NAME}.apk"
+          ls -lh artifacts
+
+      - name: Upload APK Central
+        uses: actions/upload-artifact@v4
+        with:
+          name: ViaPrime-Central-apk
+          path: artifacts/*.apk
+          if-no-files-found: error
