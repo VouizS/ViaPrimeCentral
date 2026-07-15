@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 260" role="img" aria-label="Táxi premium Via Prime visto de cima">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.48" stop-color="#f4f4f4"/>
+      <stop offset="1" stop-color="#cfcfcf"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#343434"/>
+      <stop offset="1" stop-color="#090909"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9f6d12"/>
+      <stop offset="0.5" stop-color="#f4c55a"/>
+      <stop offset="1" stop-color="#a87213"/>
+    </linearGradient>
+  </defs>
+
+  <path
+    d="M80 4C54 4 39 15 35 38L25 204C23 236 43 256 80 256C117 256 137 236 135 204L125 38C121 15 106 4 80 4Z"
+    fill="url(#body)"
+    stroke="#2b2b2b"
+    stroke-width="2"
+  />
+
+  <path
+    d="M51 25C60 14 70 11 80 11C90 11 100 14 109 25L116 52H44L51 25Z"
+    fill="#f8f8f8"
+    stroke="#d8d8d8"
+    stroke-width="1.2"
+  />
+
+  <path
+    d="M46 57C53 44 63 38 80 38C97 38 107 44 114 57L109 92C100 86 91 83 80 83C69 83 60 86 51 92L46 57Z"
+    fill="url(#glass)"
+    stroke="#0a0a0a"
+    stroke-width="2"
+  />
+
+  <path
+    d="M51 173C60 167 69 164 80 164C91 164 100 167 109 173L113 210C105 220 94 224 80 224C66 224 55 220 47 210L51 173Z"
+    fill="url(#glass)"
+    stroke="#0a0a0a"
+    stroke-width="2"
+  />
+
+  <path
+    d="M35 91C38 77 42 68 48 61L49 171C43 166 39 156 36 141L31 107C30 101 31 96 35 91Z"
+    fill="#151515"
+  />
+  <path
+    d="M125 91C122 77 118 68 112 61L111 171C117 166 121 156 124 141L129 107C130 101 129 96 125 91Z"
+    fill="#151515"
+  />
+
+  <path d="M28 78L13 83C8 85 6 90 8 96L30 92Z" fill="#1d1d1d" stroke="#060606" stroke-width="1.5"/>
+  <path d="M132 78L147 83C152 85 154 90 152 96L130 92Z" fill="#1d1d1d" stroke="#060606" stroke-width="1.5"/>
+
+  <path d="M49 30L60 22L54 44L46 49Z" fill="url(#gold)"/>
+  <path d="M111 30L100 22L106 44L114 49Z" fill="url(#gold)"/>
+
+  <path d="M37 221C47 239 61 247 80 247C99 247 113 239 123 221L119 232C109 247 96 253 80 253C64 253 51 247 41 232Z" fill="url(#gold)"/>
+  <path d="M42 228L49 238" stroke="#e33a2c" stroke-width="4" stroke-linecap="round"/>
+  <path d="M118 228L111 238" stroke="#e33a2c" stroke-width="4" stroke-linecap="round"/>
+
+  <rect x="61" y="111" width="38" height="23" rx="8" fill="#171717" stroke="#5d4215" stroke-width="1.5"/>
+  <rect x="64" y="114" width="32" height="17" rx="6" fill="url(#gold)"/>
+  <g fill="#151515">
+    <rect x="69" y="118" width="5" height="5"/>
+    <rect x="79" y="118" width="5" height="5"/>
+    <rect x="89" y="118" width="5" height="5"/>
+    <rect x="74" y="123" width="5" height="5"/>
+    <rect x="84" y="123" width="5" height="5"/>
+  </g>
+
+  <rect x="76" y="17" width="8" height="17" rx="4" fill="#1b1b1b"/>
+  <path d="M45 53C54 48 64 45 80 45C96 45 106 48 115 53" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M49 171C58 167 67 165 80 165C93 165 102 167 111 171" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
+  <path d="M43 101L43 188" stroke="#b7b7b7" stroke-width="1"/>
+  <path d="M117 101L117 188" stroke="#b7b7b7" stroke-width="1"/>
+  <path d="M54 138H106" stroke="#d6a33a" stroke-opacity="0.5" stroke-width="1.5"/>
+</svg>

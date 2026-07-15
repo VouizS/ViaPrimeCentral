@@ -1,0 +1,38 @@
+name: via_prime_central
+description: Central administrativa Via Prime para gestao da frota.
+publish_to: "none"
+version: 0.3.6-r1+37
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: any
+  shared_preferences: any
+  supabase_flutter: ^2.16.0
+  intl: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/via_prime_hero.jpg
+    - assets/branding/via_prime_crown.png
+    - assets/branding/via_prime_launcher.png
+    - assets/branding/via_prime_adaptive.png
+    - assets/branding/via_prime_playstore_512.png
+    - assets/branding/via_prime_taxi_premium.svg
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  image_path: assets/branding/via_prime_launcher.png
+  adaptive_icon_background: "#000000"
+  adaptive_icon_foreground: assets/branding/via_prime_adaptive.png
+  min_sdk_android: 21
